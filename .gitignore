@@ -20,8 +20,7 @@ wc.db
 # 忽略掉常用office办公文件生成的缓存文件
 ~$*
 
-# 不提供包锁文件 自动生成的文件 不应该提交到仓库中
-pnpm-lock.yaml
+# pnpm-lock.yaml 必须提交，云端格式化工作流靠它做 pnpm 缓存和冻结安装。
 
 # WorkBuddy 运行时目录：技能联接指向 .agents/skills，记忆与临时产物为本地数据，均不入库
 .workbuddy/skills
