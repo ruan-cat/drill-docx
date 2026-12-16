@@ -5,6 +5,9 @@
 	"description": "这是一个单纯的仓库，仅仅是为了存储文档。是一个静态文件存储库",
 	"packageManager": "pnpm@12.4.1",
 	"main": "index.js",
+	"engines": {
+		"node": ">=24.24.0"
+	},
 	"scripts": {
 		"up-taze": "pnpm up @ruan-cat/taze-config -L && npx taze -r",
 		"clear:deps": "rimraf -g '**/{node_modules,package-lock.json,pnpm-lock.yaml}'",
