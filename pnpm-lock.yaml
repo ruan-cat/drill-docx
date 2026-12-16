@@ -184,8 +184,8 @@ importers:
         specifier: ^0.2.2
         version: 0.2.2
       "@ruan-cat/commitlint-config":
-        specifier: ^4.9.1
-        version: 4.9.6(commitizen@4.3.1(@types/node@26.5.1)(typescript@7.0.2))(cz-git@1.12.0)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))
+        specifier: 5.2.1
+        version: 5.2.1(commitizen@4.3.1(@types/node@26.5.1)(typescript@7.0.2))(cz-git@1.12.0)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))
       "@ruan-cat/taze-config":
         specifier: ^1.0.2
         version: 1.0.6(js-yaml@4.1.1)(taze@19.11.0)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))
@@ -576,12 +576,10 @@ packages:
     resolution:
       { integrity: sha512-4TJ3DFtlf1L5LDMaM6CanJ/0lckGNtJcMjQ1NAV6zDmA0tEHKZtxNKin8EgPaVX1YzljbxckyT2tJrpQKAtngQ== }
 
-  "@ruan-cat/commitlint-config@4.9.6":
+  "@ruan-cat/commitlint-config@5.2.1":
     resolution:
-      {
-        integrity: sha512-Nw92jMldgMFRut800aausPdgLRwFe+H3tUxHpjITv5o1KOsUtrarkWcjXEDAE1DOomVDMnXkVDtrZVDjbfGRIw==,
-        tarball: https://registry.npmjs.org/@ruan-cat/commitlint-config/-/commitlint-config-4.9.6.tgz,
-      }
+      { integrity: sha512-eI5Wfz4pa3S3DEY3Eo+vh3BDpQpKkjborIKOXQlfBLb2/dDT3amUCWIe4Bp17U4Ep132ExVXSv2MjzTWyqwgdA== }
+    engines: { node: ">=24.24.0" }
     hasBin: true
     peerDependencies:
       commitizen: ">=4"
@@ -600,6 +598,25 @@ packages:
   "@ruan-cat/utils@4.24.0":
     resolution:
       { integrity: sha512-nugGGo3Fisv1q2Qpt7MxNmbmKvoHSLMeLgDlSS+IH9W+icgiLXpEIoQgWqn5o/7fC9KjvGIAfjyRDiViodL6GQ== }
+    hasBin: true
+    peerDependencies:
+      js-yaml: "*"
+      typescript: ">=5"
+      unplugin-vue-router: ^0.12.0
+      vite-plugin-autogeneration-import-file: ">=3"
+    peerDependenciesMeta:
+      js-yaml:
+        optional: true
+      typescript:
+        optional: true
+      unplugin-vue-router:
+        optional: true
+      vite-plugin-autogeneration-import-file:
+        optional: true
+
+  "@ruan-cat/utils@4.26.0":
+    resolution:
+      { integrity: sha512-6wb1mBuBcetextSpfqsN9GYeK2fKGMsoVTuk8Kc2iOGZ5MtrbNrFC+5M5fDp+2JDCOUpWHEzq5a6EZsXep6LOQ== }
     hasBin: true
     peerDependencies:
       js-yaml: "*"
@@ -2443,9 +2460,9 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  "@ruan-cat/commitlint-config@4.9.6(commitizen@4.3.1(@types/node@26.5.1)(typescript@7.0.2))(cz-git@1.12.0)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))":
+  "@ruan-cat/commitlint-config@5.2.1(commitizen@4.3.1(@types/node@26.5.1)(typescript@7.0.2))(cz-git@1.12.0)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))":
     dependencies:
-      "@ruan-cat/utils": 4.24.0(js-yaml@4.1.1)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))
+      "@ruan-cat/utils": 4.26.0(js-yaml@4.1.1)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))
       changelogen: 0.6.2
       commander: 13.1.0
       commitizen: 4.3.1(@types/node@26.5.1)(typescript@7.0.2)
@@ -2501,6 +2518,33 @@ snapshots:
       - vue
 
   "@ruan-cat/utils@4.24.0(js-yaml@4.1.1)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))":
+    dependencies:
+      "@vueuse/integrations": 13.9.0(axios@1.14.0)(vue@3.5.42(typescript@7.0.2))
+      axios: 1.14.0
+      consola: 3.4.2
+      lodash-es: 4.18.1
+      pkg-types: 2.3.0
+      pnpm-workspace-yaml: 1.6.0
+      tinyglobby: 0.2.15
+    optionalDependencies:
+      js-yaml: 4.1.1
+      typescript: 7.0.2
+    transitivePeerDependencies:
+      - async-validator
+      - change-case
+      - debug
+      - drauu
+      - focus-trap
+      - fuse.js
+      - idb-keyval
+      - jwt-decode
+      - nprogress
+      - qrcode
+      - sortablejs
+      - universal-cookie
+      - vue
+
+  "@ruan-cat/utils@4.26.0(js-yaml@4.1.1)(typescript@7.0.2)(vue@3.5.42(typescript@7.0.2))":
     dependencies:
       "@vueuse/integrations": 13.9.0(axios@1.14.0)(vue@3.5.42(typescript@7.0.2))
       axios: 1.14.0
